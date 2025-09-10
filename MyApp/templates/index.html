@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static "css/index.css" %}" />
+    <title>Document</title>
+</head>
+<body>
+    <!-- <img src="{% static "images/i.webp" %}" alt="зимний лес" >
+    <h1><p>Я есть Грут </p></h1>
+    <form method="POST" action="user/" name="Форма юзера">
+        {% csrf_token %}
+        <h2>Name:</h2>
+        <input name="InpName">
+        
+            <input type="submit" value="отправить в Рай!">
+       
+
+        <h2> Введите почту:</h2>
+        <input name="InpEmail" type="email">
+
+        <h2> Введите дату регестрации </h2>
+        <input name="InpDate" type="date">
+        <br><input type="submit" value="отправить в АД!">
+
+    </form>
+    <form method="post" action="student/">
+        {% csrf_token %}
+        <input type="text" name="student1">
+        <input type="text" name="student1">
+        <input type="text" name="student1">
+        <input type="submit" value="Отправить">
+    </form> -->
+    <form method="POST" action="firstForm/" name="Новая форма">
+        {% csrf_token %}
+        <h1>Ваше Имя</h1>
+        <input type="text" name="name">
+        <h1>cabinet</h1>
+        <input type="number" name="cabinet">
+        <h1>proverka</h1>
+        <input type="radio" name="proverka">
+        <h1>rese</h1>
+        <input type="reset" name="reset">
+        <h1>course</h1>
+        <input type="number" name="course">
+        <h1>nameCourse</h1>
+        <input type="text" name="nameCourse">
+        <h1>Поле отправки:</h1>
+        <input type="submit" value="ЖГИ!">
+    </form>
+</body>
+</html>
